@@ -1,0 +1,6 @@
+{
+  "name": "NO MARGIN",
+  "description": "A brutalist precision reflex ball game with punishing obstacle gauntlets, ghost replays, and live rage-quit statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
